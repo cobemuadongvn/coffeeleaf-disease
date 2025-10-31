@@ -1,0 +1,30 @@
+# ==== Python ====
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==== TensorFlow / Model ====
+*.h5
+*.keras
+*.ckpt
+*.tflite
+*.dll
+
+# ==== Node / React Native ====
+node_modules/
+dist/
+build/
+.expo/
+.expo-shared/
+*.log
+*.gradle
+*.keystore
+
+# ==== System ====
+.DS_Store
+Thumbs.db
+
+# ==== Environment / Config ====
+.env

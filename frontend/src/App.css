@@ -1,0 +1,156 @@
+/* giao diện chính */
+body {
+  margin: 0;
+  background: linear-gradient(145deg, #e6f3ec, #f7fdf9);
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* container chính */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* header */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+  animation: fadeIn 1s ease;
+}
+
+.header h1 {
+  font-size: 2.2rem;
+  color: #1b5e20;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 1rem;
+  color: #444;
+}
+
+/* upload box */
+.upload-section {
+  background: #fff;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 450px;
+  text-align: center;
+  animation: fadeInUp 1s ease;
+}
+
+.upload-box {
+  display: block;
+  border: 2px dashed #ccc;
+  border-radius: 15px;
+  padding: 30px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.upload-box:hover {
+  border-color: #4caf50;
+  background: #f4fff6;
+}
+
+.upload-text {
+  font-size: 1rem;
+  color: #666;
+}
+
+.preview {
+  width: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* Button */
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.predict-btn,
+.clear-btn {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.predict-btn {
+  background: #4caf50;
+  color: white;
+}
+
+.predict-btn:hover {
+  background: #388e3c;
+  transform: scale(1.05);
+}
+
+.clear-btn {
+  background: #f44336;
+  color: white;
+}
+
+.clear-btn:hover {
+  background: #d32f2f;
+  transform: scale(1.05);
+}
+
+/* Result box */
+.result-box {
+  margin-top: 30px;
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 25px;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 1s ease;
+}
+
+.result-box h2 {
+  color: #2e7d32;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 40px;
+  color: #555;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Hiệu ứng animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
