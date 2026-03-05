@@ -154,3 +154,41 @@ body {
     opacity: 1;
   }
 }
+
+.status {
+  text-align: center;
+  margin: 15px 0;
+  font-weight: 500;
+  color: #1e88e5;
+}
+
+.result-box pre {
+  background: #f5f5f5;
+  padding: 10px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+}
+
+.system-status {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #2b7a0b;
+}
+
+.suggestion-box {
+  background: #f9f9f9;
+  border-left: 4px solid #4caf50;
+  padding: 10px;
+  margin-top: 8px;
+  white-space: pre-line;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.result-image {
+  margin-top: 12px;
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+
