@@ -175,7 +175,4 @@ Tập test tham khảo hiện tại gồm 136 ảnh: 4 class bệnh từ BRACOL 
 
 ## Ghi Chú Thiết Kế
 
-- PostgreSQL chỉ lưu metadata và đường dẫn ảnh.
-- Ảnh gốc và Grad-CAM được lưu trong `storage/`.
-- `storage/` và `reports/` không commit vào Git.
-- PostgREST chưa cần dùng vì FastAPI đang xử lý upload, AI inference, Grad-CAM và API lịch sử.
+- Dự án được thực hiện với mục đích phục vụ học tập học phần Chuyên đề Công nghệ thông tin
