@@ -4,3 +4,9 @@ tensorflow
 pillow
 numpy
 python-multipart
+matplotlib
+kagglehub
+gdown
+sqlalchemy
+psycopg[binary]
+python-dotenv

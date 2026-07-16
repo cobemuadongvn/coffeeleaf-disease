@@ -28,3 +28,18 @@ Thumbs.db
 
 # ==== Environment / Config ====
 .env
+backend/.env
+
+# ==== Evaluation output ====
+reports/
+
+# ==== Local storage ====
+storage/
+
+# ==== Local test image data ====
+test_images/**/*.jpg
+test_images/**/*.jpeg
+test_images/**/*.png
+test_images/**/*.webp
+test_images/**/*.bmp
+test_images/*_metadata.csv
